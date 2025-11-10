@@ -1,0 +1,8 @@
+com\example\recipeapi\controller\RecipeController.class
+com\example\recipeapi\dto\PagedRecipeResponse.class
+com\example\recipeapi\repository\RecipeRepository.class
+com\example\recipeapi\config\DataLoader$1.class
+com\example\recipeapi\RecipeApiApplication.class
+com\example\recipeapi\model\Recipe.class
+com\example\recipeapi\config\DataLoader.class
+com\example\recipeapi\service\RecipeService.class
